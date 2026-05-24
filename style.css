@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.calculator {
+    width: 400px;
+    margin: 100px auto;
+    padding: 25px;
+    background-color: rgb(253, 12, 209);
+    border: 10px solid #091cc6;
+    text-align: center;
+}
+
+h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+p {
+    margin: 15px 0;
+}
+
+input[type="text"] {
+    padding: 8px;
+    font-size: 16px;
+}
+
+input[type="button"] {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #7f35ff;
+    color: rgb(19, 150, 12);
+    cursor: pointer;
+}
+
+input[type="button"]:hover {
+    background-color: #f90000;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Завдання 5 - Калькулятор суми</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        function calculateSum() {
+            // перетворюємо значення з полів на числа
+            let val1 = parseFloat(document.getElementById("num1").value);
+            let val2 = parseFloat(document.getElementById("num2").value);
+
+            // Перевірка на коректність введення
+            if (isNaN(val1) || isNaN(val2)) {
+                alert("Будь ласка, введіть коректні числа в обидва поля.");
+                return;
+            }
+
+            let result = val1 + val2;
+
+            
+            document.getElementById("sumResult").value = result;
+
+            alert("Сума дорівнює: " + result);
+        }
+    </script>
+</head>
+<body>
+
+    <div class="calculator">
+        <h3>Обчислення суми двох чисел</h3>
+
+        <form>
+            <p>
+                Число 1:
+                <input type="text" id="num1" size="10">
+            </p>
+
+            <p>
+                Число 2:
+                <input type="text" id="num2" size="10">
+            </p>
+
+            <p>
+                <input type="button"
+                       value="Обчислити суму"
+                       onclick="calculateSum()">
+            </p>
+
+            <p>
+                Результат:
+                <input type="text"
+                       id="sumResult"
+                       size="10"
+                       readonly>
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>
